@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Spring Music Night",
+    "date": "12 Dec 2026, 6:00 PM",
+    "venue": "Main Auditorium",
+    "price": 500,
+    "rows": 5,
+    "seatsPerRow": 8
+  },
+  {
+    "id": 2,
+    "title": "Future of Apps Tech Talk",
+    "date": "15 Dec 2026, 11:00 AM",
+    "venue": "Seminar Hall B",
+    "price": 200,
+    "rows": 4,
+    "seatsPerRow": 6
+  },
+  {
+    "id": 3,
+    "title": "Winter Fest Carnival",
+    "date": "20 Dec 2026, 4:00 PM",
+    "venue": "Central Lawn",
+    "price": 300,
+    "rows": 6,
+    "seatsPerRow": 8
+  },
+  {
+    "id": 4,
+    "title": "Poetry and Chai Evening",
+    "date": "22 Dec 2026, 7:00 PM",
+    "venue": "Library Courtyard",
+    "price": 150,
+    "rows": 3,
+    "seatsPerRow": 6
+  },
+  {
+    "id": 5,
+    "title": "Robotics Showcase",
+    "date": "28 Dec 2026, 10:00 AM",
+    "venue": "Engineering Block Hall",
+    "price": 250,
+    "rows": 4,
+    "seatsPerRow": 8
+  }
+]
